@@ -7,7 +7,7 @@
 |**dash**|**Custom Homelab Dashboard**|**Docker Images**|**[code](https://github.com/epichouse/dash)**|**[actions](https://github.com/epichouse/dash/actions)**|**[settings](https://github.com/epichouse/dash/settings)**|
 |**docs**|**Documentation**|**Docker Images**|**[code](https://github.com/epichouse/docs)**|**[actions](https://github.com/epichouse/docs/actions)**|**[settings](https://github.com/epichouse/docs/settings)**|
 |**ipam-tool**|**Custom IPAM Tool**|**Docker Images**|**[code](https://github.com/epichouse/ipam-tool)**|**[actions](https://github.com/epichouse/ipam-tool/actions)**|**[settings](https://github.com/epichouse/ipam-tool/settings)**|
-|**github-management**|**GitHub Organisation Configuration**|**GitHub Management, Terraform Deployment**|**[code](https://github.com/epichouse/github-management)**|**[actions](https://github.com/epichouse/github-management/actions)**|**[settings](https://github.com/epichouse/github-management/settings)**|
+|**github-management**|**GitHub Organisation Configuration**|**GitHub Management**|**[code](https://github.com/epichouse/github-management)**|**[actions](https://github.com/epichouse/github-management/actions)**|**[settings](https://github.com/epichouse/github-management/settings)**|
 |**github-templates**|**GitHub Actions Template Library**|**GitHub Management**|**[code](https://github.com/epichouse/github-templates)**|**[actions](https://github.com/epichouse/github-templates/actions)**|**[settings](https://github.com/epichouse/github-templates/settings)**|
 
 This file is automatically populated by Terraform  
